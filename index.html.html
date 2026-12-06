@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kebijakan Privasi aplikasi TugasKu.">
+  <title>Kebijakan Privasi - TugasKu</title>
+  <style>
+    :root { color-scheme: light; --blue:#1459d9; --ink:#19243a; --muted:#56627a; --line:#e4eaf4; --bg:#f5f8ff; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+    header { background:linear-gradient(135deg,#0e4fca,#2385ef); color:#fff; padding:42px 20px; }
+    header .wrap, main { max-width:900px; margin:0 auto; }
+    .brand { display:flex; align-items:center; gap:14px; }
+    .brand-mark { width:54px; height:54px; border-radius:15px; background:#fff; color:var(--blue); display:grid; place-items:center; font-weight:800; font-size:24px; }
+    h1 { margin:0; font-size:clamp(27px,5vw,38px); }
+    header p { margin:8px 0 0; color:#eaf2ff; }
+    main { padding:28px 18px 52px; }
+    article { background:#fff; border:1px solid var(--line); border-radius:18px; padding:clamp(20px,4vw,38px); box-shadow:0 10px 30px rgba(24,60,120,.06); }
+    h2 { margin:30px 0 8px; color:#124fb9; font-size:21px; }
+    h2:first-of-type { margin-top:22px; }
+    p { margin:9px 0; }
+    ul { padding-left:22px; }
+    li { margin:6px 0; }
+    .meta { display:flex; flex-wrap:wrap; gap:8px 18px; color:var(--muted); font-size:14px; border-bottom:1px solid var(--line); padding-bottom:18px; }
+    .note { background:#eef5ff; border-left:4px solid var(--blue); padding:13px 15px; border-radius:8px; margin:18px 0; }
+    a { color:#1459d9; overflow-wrap:anywhere; }
+    footer { text-align:center; padding:0 16px 30px; font-size:13px; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <div class="brand-mark">TK</div>
+        <div>
+          <h1>Kebijakan Privasi TugasKu</h1>
+          <p>Informasi tentang data yang digunakan saat Anda memakai aplikasi TugasKu.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <article>
+      <div class="meta">
+        <span><strong>Pengembang:</strong> Dimas Putra Harsono</span>
+        <span><strong>Berlaku sejak:</strong> 7 Desember 2026</span>
+        <span><strong>Aplikasi:</strong> TugasKu untuk Android</span>
+      </div>
+
+      <p>Kebijakan Privasi ini menjelaskan bagaimana aplikasi TugasKu mengelola informasi ketika Anda menggunakan aplikasi. TugasKu adalah aplikasi untuk membantu pengguna mencatat tugas, mengatur jadwal kuliah, dan menerima pengingat deadline.</p>
+
+      <h2>1. Informasi yang Disimpan</h2>
+      <p>TugasKu menyimpan informasi berikut secara lokal pada perangkat Android yang digunakan:</p>
+      <ul>
+        <li><strong>Informasi akun:</strong> nama dan alamat email yang dimasukkan ketika membuat akun atau memperbarui profil.</li>
+        <li><strong>Informasi autentikasi:</strong> kata sandi diproses menjadi hash menggunakan PBKDF2-HMAC-SHA256 dengan salt acak sebelum disimpan. Kata sandi tidak dimaksudkan untuk disimpan sebagai teks biasa pada versi aplikasi yang menerapkan mekanisme ini.</li>
+        <li><strong>Informasi tugas:</strong> judul, mata kuliah, deskripsi, deadline, prioritas, dan status penyelesaian tugas yang dimasukkan pengguna.</li>
+        <li><strong>Informasi jadwal:</strong> informasi jadwal kuliah yang dimasukkan pengguna.</li>
+        <li><strong>Pengaturan dan cache aplikasi:</strong> pengaturan pengingat serta data kalender hari libur yang pernah diambil agar dapat ditampilkan kembali.</li>
+      </ul>
+
+      <h2>2. Cara Penyimpanan dan Penggunaan Data</h2>
+      <p>Informasi akun, tugas, jadwal, dan pengaturan disimpan di penyimpanan lokal aplikasi pada perangkat. Data tugas dan jadwal dipisahkan berdasarkan akun lokal yang digunakan pada perangkat tersebut.</p>
+      <p>Versi aplikasi ini tidak menyediakan akun berbasis server atau sinkronisasi data tugas dan jadwal ke server milik pengembang. Karena itu, data lokal dapat tidak tersedia pada perangkat lain.</p>
+
+      <h2>3. Penggunaan Koneksi Internet dan Layanan Pihak Ketiga</h2>
+      <p>TugasKu menggunakan koneksi internet untuk mengambil informasi hari libur umum melalui layanan Nager.Date API di <a href="https://date.nager.at/" target="_blank" rel="noopener noreferrer">https://date.nager.at/</a>.</p>
+      <p>Permintaan kalender menggunakan kode negara dan tahun untuk mengambil daftar hari libur. Berdasarkan implementasi fitur kalender, nama, email, kata sandi, tugas, dan jadwal pengguna tidak diperlukan untuk permintaan tersebut. Penggunaan layanan Nager.Date tunduk pada kebijakan dan ketentuan layanan penyedia tersebut.</p>
+
+      <h2>4. Notifikasi</h2>
+      <p>TugasKu dapat menjadwalkan notifikasi pada perangkat untuk mengingatkan pengguna tentang deadline tugas. Notifikasi ini digunakan sebagai fitur lokal aplikasi. Pengguna dapat mengatur izin notifikasi melalui pengaturan Android.</p>
+
+      <h2>5. Pembagian Informasi</h2>
+      <p>TugasKu tidak menyediakan fitur untuk mengirim informasi akun, tugas, atau jadwal pengguna ke server milik pengembang. Informasi kalender diambil dari layanan Nager.Date sebagaimana dijelaskan di atas. Sistem operasi Android atau penyedia layanan perangkat dapat memproses data sesuai pengaturan dan kebijakan mereka sendiri.</p>
+
+      <h2>6. Keamanan Informasi</h2>
+      <p>TugasKu menerapkan penyimpanan lokal aplikasi dan pemrosesan kata sandi dalam bentuk hash pada versi yang menggunakan mekanisme autentikasi tersebut. Namun, tidak ada metode penyimpanan atau pengiriman elektronik yang dapat dijamin sepenuhnya aman. Pengguna disarankan mengamankan perangkat, menggunakan kunci layar, dan tidak membagikan kata sandi kepada orang lain.</p>
+
+      <h2>7. Penyimpanan, Penghapusan, dan Pencadangan</h2>
+      <p>Data aplikasi disimpan pada perangkat sampai data aplikasi dihapus atau aplikasi dihapus dari perangkat. Pengguna dapat menghapus penyimpanan aplikasi melalui pengaturan Android. Tindakan ini dapat menghapus akun lokal, tugas, jadwal, pengaturan, dan cache yang tersimpan pada perangkat.</p>
+      <p>Jika fitur pencadangan perangkat Android diaktifkan, sebagian data aplikasi mungkin termasuk dalam proses pencadangan atau pemulihan sistem, sesuai pengaturan perangkat dan layanan Android yang digunakan.</p>
+
+      <h2>8. Privasi Anak</h2>
+      <p>TugasKu ditujukan untuk membantu kegiatan belajar dan perkuliahan. Aplikasi ini tidak dirancang secara khusus untuk mengumpulkan informasi pribadi anak-anak. Orang tua atau wali yang memiliki pertanyaan mengenai penggunaan aplikasi dapat menghubungi pengembang melalui alamat email di bawah.</p>
+
+      <h2>9. Perubahan Kebijakan Privasi</h2>
+      <p>Kebijakan Privasi dapat diperbarui apabila terdapat perubahan fitur, cara pengelolaan informasi, atau ketentuan yang berlaku. Versi terbaru akan dipublikasikan pada halaman ini beserta tanggal pembaruannya.</p>
+
+      <h2>10. Kontak Pengembang</h2>
+      <p>Jika Anda memiliki pertanyaan atau permintaan terkait Kebijakan Privasi dan pengelolaan data pada TugasKu, silakan hubungi:</p>
+      <p><strong>Dimas Putra Harsono</strong><br>
+      Email: <a href="mailto:putradimass721@gmail.com">putradimass721@gmail.com</a></p>
+
+      <div class="note">
+        <strong>Catatan untuk pengguna:</strong> TugasKu menyimpan data akun, tugas, dan jadwal secara lokal. Menghapus data aplikasi atau menghapus aplikasi dari perangkat dapat menyebabkan data lokal tidak dapat dipulihkan, kecuali tersedia salinan cadangan dari sistem perangkat.
+      </div>
+    </article>
+  </main>
+  <footer>© 2026 TugasKu · Kebijakan Privasi</footer>
+</body>
+</html>
